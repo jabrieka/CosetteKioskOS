@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: 15 81 50;
+  --brand-secondary: 212 160 23;
+  --brand-accent: 184 115 51;
+  --brand-authority: 44 44 122;
+  --brand-surface: 246 241 231;
+  --brand-dark: 26 36 29;
+  --font-sans: Arial;
+  --font-display: Georgia;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: rgb(var(--brand-dark));
+  background: rgb(var(--brand-surface));
+  font-family: var(--font-sans), Arial, sans-serif;
+}
+button, input, textarea, select { font: inherit; }
+.focus-ring { outline: 2px solid transparent; outline-offset: 2px; }
+.focus-ring:focus-visible { outline-color: rgb(var(--brand-secondary)); }
